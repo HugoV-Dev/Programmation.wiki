@@ -37,7 +37,8 @@ Méthode par division permet de faire un algo qui convertit un entier vers la ba
 
 Opérateurs de décalage : >>, << 
 
-ex : 0b1101 >> 2 = 0b0011 (division par 2²)
-ex : 0b1001 >> 3 = OB0001 (division par 2³) 
+ex : 
+0b1101 >> 2 = 0b0011 (division par 2²)
+0b1001 >> 3 = OB0001 (division par 2³) 
 
 ## Rappels sur l'algèbre de Boole
