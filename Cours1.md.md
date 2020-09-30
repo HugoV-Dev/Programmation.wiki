@@ -89,5 +89,5 @@ P v Q = vrai
 |---|---|---|
 |  vrai |  vrai | vrai  |
 |  vrai |  faux | faux  |
-|  faux |  vrai | vrai  |
-|  faux |  faux | faux  |
+|  faux |  vrai | faux  |
+|  faux |  faux | vrai  |
