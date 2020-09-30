@@ -84,3 +84,10 @@ P v Q = vrai
 |  faux |  faux | faux  |
 
 **Table de vérité de EQV (équivalence)**
+
+|  a | b  | a XoR b |
+|---|---|---|
+|  vrai |  vrai | vrai  |
+|  vrai |  faux | faux  |
+|  faux |  vrai | vrai  |
+|  faux |  faux | faux  |
