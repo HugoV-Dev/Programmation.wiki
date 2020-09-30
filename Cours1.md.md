@@ -82,3 +82,5 @@ P v Q = vrai
 |  vrai |  faux | vrai  |
 |  faux |  vrai | vrai  |
 |  faux |  faux | faux  |
+
+**Table de vérité de EQV (équivalence)**
