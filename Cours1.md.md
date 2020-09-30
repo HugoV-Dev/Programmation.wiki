@@ -6,7 +6,7 @@ Convention d'écriture : 1 201 357 en France, 1,201,357 aux USA
 
 préfixe : 0b pour binaire et 0x pour de l'hexadécimal.
 
-exercices : 
+**exercices : **
 
 0b 1100 1100 = 204          
 
@@ -24,7 +24,7 @@ exercices :
 
 0xA015 = 40981
 
-exercices: 
+**exercices:** 
 * conversion en binaire
 
 17 = 0b 1 0001
@@ -48,7 +48,7 @@ exercices:
 
 Méthode par division permet de faire un algo qui convertit un entier vers la base 2.
 
-Opérateurs de décalage : >>, <<. 
+**Opérateurs de décalage : >>, <<.** 
 
 ex : 
 
@@ -58,7 +58,7 @@ ex :
 
 ## Rappels sur l'algèbre de Boole
 
-^ = et / v = ou
+**^ = et / v = ou**
 
 vrai ^ faux v vrai = vrai
 
