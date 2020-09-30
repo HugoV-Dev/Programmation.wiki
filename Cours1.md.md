@@ -105,7 +105,7 @@ a IMP b = non a . b
 |  faux |  vrai | vrai  |
 |  faux |  faux | vrai  |
 
-**Table de vérité de IMP (implique)**
+**Table de vérité de INH (inhibe)**
 
 a INH b = a et non b
 
