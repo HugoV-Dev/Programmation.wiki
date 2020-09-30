@@ -57,3 +57,19 @@ ex :
 0b1001 >> 3 = OB0001 (division par 2³) 
 
 ## Rappels sur l'algèbre de Boole
+
+^ = et / v = ou
+
+vrai ^ faux v vrai = vrai
+
+vrai v non faux = vrai 
+
+non(vrai ^ faux) v vrai = vrai
+
+P = vrai
+
+Q = faux
+
+P ^ Q = faux
+
+P v Q = vrai
