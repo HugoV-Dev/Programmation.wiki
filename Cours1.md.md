@@ -6,7 +6,8 @@ Convention d'écriture : 1 201 357 en France, 1,201,357 aux USA
 
 préfixe : 0b pour binaire et 0x pour de l'hexadécimal.
 
-exercices : 0b 1100 1100 = 204          
+exercices : 
+0b 1100 1100 = 204          
 0b 1111 = 15
 0b 1000 = 8
 0b 1111 0001 = 241
