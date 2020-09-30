@@ -73,3 +73,12 @@ Q = faux
 P ^ Q = faux
 
 P v Q = vrai
+
+**Table de vérité de XoR**
+
+|  a | b  | a XoR b |
+|---|---|---|
+|  vrai |  vrai | faux  |
+|  vrai |  faux | vrai  |
+|  faux |  vrai | vrai  |
+|  faux |  faux | faux  |
