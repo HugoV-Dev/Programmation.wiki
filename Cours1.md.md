@@ -93,3 +93,25 @@ Si a = b alors a EQV b est vrai
 |  vrai |  faux | faux  |
 |  faux |  vrai | faux  |
 |  faux |  faux | vrai  |
+
+**Table de vérité de IMP (implique)**
+
+a IMP b = non a . b
+
+|  a | b  | a IMP b |
+|---|---|---|
+|  vrai |  vrai | vrai  |
+|  vrai |  faux | faux  |
+|  faux |  vrai | vrai  |
+|  faux |  faux | vrai  |
+
+**Table de vérité de IMP (implique)**
+
+a INH b = a et non b
+
+|  a | b  | a INH b |
+|---|---|---|
+|  vrai |  vrai | faux  |
+|  vrai |  faux | vrai  |
+|  faux |  vrai | faux  |
+|  faux |  faux | faux  |
