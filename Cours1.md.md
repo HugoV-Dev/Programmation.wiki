@@ -85,6 +85,8 @@ P v Q = vrai
 
 **Table de vérité de EQV (équivalence)**
 
+Si a = b alors a EQV b est vrai
+
 |  a | b  | a EQV b |
 |---|---|---|
 |  vrai |  vrai | vrai  |
