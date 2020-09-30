@@ -35,10 +35,11 @@ exercices:
 
 Méthode par division permet de faire un algo qui convertit un entier vers la base 2.
 
-Opérateurs de décalage : >>, << 
+Opérateurs de décalage : >>, <<. 
 
 ex : 
 0b1101 >> 2 = 0b0011 (division par 2²)
+
 0b1001 >> 3 = OB0001 (division par 2³) 
 
 ## Rappels sur l'algèbre de Boole
